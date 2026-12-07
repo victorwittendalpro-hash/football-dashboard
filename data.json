@@ -444,7 +444,7 @@
           3,
           3,
           3,
-          null,
+          3,
           null,
           null,
           null,
@@ -458,8 +458,8 @@
           null,
           null
         ],
-        "bm": 17,
-        "be": 6
+        "bm": 20,
+        "be": 7
       },
       {
         "name": "Newcastle",
@@ -468,7 +468,7 @@
           1,
           3,
           0,
-          null,
+          3,
           null,
           null,
           null,
@@ -482,8 +482,8 @@
           null,
           null
         ],
-        "bm": 6,
-        "be": 4
+        "bm": 8,
+        "be": 5
       },
       {
         "name": "Tottenham",
@@ -492,7 +492,7 @@
           3,
           0,
           3,
-          null,
+          0,
           null,
           null,
           null,
@@ -507,7 +507,7 @@
           null
         ],
         "bm": 9,
-        "be": 8
+        "be": 13
       },
       {
         "name": "Nothimgham Forrest",
@@ -516,31 +516,7 @@
           1,
           3,
           0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 12,
-        "be": 12
-      },
-      {
-        "name": "Everton",
-        "matches": [
-          0,
-          3,
-          3,
-          3,
-          null,
+          1,
           null,
           null,
           null,
@@ -555,7 +531,31 @@
           null
         ],
         "bm": 13,
-        "be": 7
+        "be": 13
+      },
+      {
+        "name": "Everton",
+        "matches": [
+          0,
+          3,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 13,
+        "be": 9
       },
       {
         "name": "Leicester",
@@ -564,7 +564,79 @@
           3,
           3,
           3,
+          3,
           null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 14,
+        "be": 8
+      },
+      {
+        "name": "Aston Villa",
+        "matches": [
+          3,
+          0,
+          3,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 15,
+        "be": 10
+      },
+      {
+        "name": "Bournemouth",
+        "matches": [
+          3,
+          0,
+          1,
+          3,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 14,
+        "be": 16
+      },
+      {
+        "name": "Crystal Palace",
+        "matches": [
+          1,
+          3,
+          3,
+          1,
+          1,
           null,
           null,
           null,
@@ -579,40 +651,16 @@
           null
         ],
         "bm": 10,
-        "be": 5
+        "be": 6
       },
       {
-        "name": "Aston Villa",
+        "name": "Chelsea",
         "matches": [
           3,
           0,
-          3,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 12,
-        "be": 10
-      },
-      {
-        "name": "Bournemouth",
-        "matches": [
-          3,
           0,
-          1,
+          0,
           3,
-          null,
           null,
           null,
           null,
@@ -627,55 +675,7 @@
           null
         ],
         "bm": 13,
-        "be": 13
-      },
-      {
-        "name": "Crystal Palace",
-        "matches": [
-          1,
-          3,
-          3,
-          1,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 4
-      },
-      {
-        "name": "Chelsea",
-        "matches": [
-          3,
-          0,
-          0,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 13
+        "be": 14
       },
       {
         "name": "Hull City",
@@ -684,7 +684,7 @@
           1,
           3,
           1,
-          null,
+          1,
           null,
           null,
           null,
@@ -708,7 +708,7 @@
           0,
           3,
           0,
-          null,
+          0,
           null,
           null,
           null,
@@ -723,7 +723,7 @@
           null
         ],
         "bm": 8,
-        "be": 9
+        "be": 11
       }
     ],
     "Liga": [
@@ -1965,6 +1965,15 @@
             "136": 1,
             "192": 1
           }
+        },
+        "4": {
+          "bm": 3,
+          "be": 1,
+          "pts": 3,
+          "scorers": {
+            "56": 1,
+            "136": 1
+          }
         }
       },
       "4": {
@@ -1990,6 +1999,12 @@
           "bm": 0,
           "be": 2,
           "pts": 0,
+          "scorers": {}
+        },
+        "4": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
           "scorers": {}
         }
       },
@@ -2017,6 +2032,12 @@
           "be": 2,
           "pts": 3,
           "scorers": {}
+        },
+        "4": {
+          "bm": 0,
+          "be": 5,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "6": {
@@ -2042,6 +2063,12 @@
           "bm": 1,
           "be": 3,
           "pts": 0,
+          "scorers": {}
+        },
+        "4": {
+          "bm": 1,
+          "be": 1,
+          "pts": 1,
           "scorers": {}
         }
       },
@@ -2069,6 +2096,12 @@
           "be": 1,
           "pts": 3,
           "scorers": {}
+        },
+        "4": {
+          "bm": 0,
+          "be": 2,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "8": {
@@ -2093,6 +2126,12 @@
         "3": {
           "bm": 3,
           "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "4": {
+          "bm": 4,
+          "be": 3,
           "pts": 3,
           "scorers": {}
         }
@@ -2121,6 +2160,12 @@
           "be": 4,
           "pts": 3,
           "scorers": {}
+        },
+        "4": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "10": {
@@ -2147,6 +2192,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "4": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "11": {
@@ -2169,6 +2220,12 @@
           "scorers": {}
         },
         "3": {
+          "bm": 2,
+          "be": 2,
+          "pts": 1,
+          "scorers": {}
+        },
+        "4": {
           "bm": 2,
           "be": 2,
           "pts": 1,
@@ -2207,6 +2264,12 @@
             "141": 1,
             "195": 1
           }
+        },
+        "4": {
+          "bm": 5,
+          "be": 1,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "13": {
@@ -2229,6 +2292,12 @@
           "scorers": {}
         },
         "3": {
+          "bm": 0,
+          "be": 0,
+          "pts": 1,
+          "scorers": {}
+        },
+        "4": {
           "bm": 0,
           "be": 0,
           "pts": 1,
@@ -2257,6 +2326,12 @@
         "3": {
           "bm": 1,
           "be": 3,
+          "pts": 0,
+          "scorers": {}
+        },
+        "4": {
+          "bm": 0,
+          "be": 2,
           "pts": 0,
           "scorers": {}
         }
