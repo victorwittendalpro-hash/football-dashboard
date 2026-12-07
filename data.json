@@ -10,7 +10,7 @@
           1,
           1,
           0,
-          null,
+          0,
           null,
           null,
           null,
@@ -24,8 +24,8 @@
           null,
           null
         ],
-        "bm": 9,
-        "be": 5
+        "bm": 10,
+        "be": 7
       },
       {
         "name": "Inter Milan",
@@ -3342,6 +3342,14 @@
           "be": 1,
           "pts": 0,
           "scorers": {}
+        },
+        "4": {
+          "bm": 1,
+          "be": 2,
+          "pts": 0,
+          "scorers": {
+            "135": 1
+          }
         }
       },
       "1": {
