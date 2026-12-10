@@ -758,7 +758,7 @@
           3,
           3,
           3,
-          null,
+          3,
           null,
           null,
           null,
@@ -772,8 +772,8 @@
           null,
           null
         ],
-        "bm": 15,
-        "be": 6
+        "bm": 17,
+        "be": 7
       },
       {
         "name": "Las Palmas",
@@ -2434,6 +2434,14 @@
           "pts": 3,
           "scorers": {
             "3": 3
+          }
+        },
+        "4": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
+          "scorers": {
+            "3": 1
           }
         }
       },
