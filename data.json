@@ -1483,7 +1483,7 @@
           1,
           3,
           3,
-          null,
+          0,
           null,
           null,
           null,
@@ -1497,7 +1497,7 @@
           null
         ],
         "bm": 10,
-        "be": 7
+        "be": 9
       },
       {
         "name": "Bayern Munich",
@@ -1507,7 +1507,7 @@
           1,
           0,
           3,
-          null,
+          3,
           null,
           null,
           null,
@@ -1520,7 +1520,7 @@
           null,
           null
         ],
-        "bm": 11,
+        "bm": 12,
         "be": 11
       },
       {
@@ -1531,247 +1531,7 @@
           3,
           3,
           3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 16,
-        "be": 9
-      },
-      {
-        "name": "Stuttgart",
-        "matches": [
           3,
-          0,
-          1,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 6,
-        "be": 9
-      },
-      {
-        "name": "Werder Breme",
-        "matches": [
-          3,
-          1,
-          3,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 11,
-        "be": 9
-      },
-      {
-        "name": "Bayer Leverkusen",
-        "matches": [
-          3,
-          1,
-          0,
-          0,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 13
-      },
-      {
-        "name": "FC Cologne",
-        "matches": [
-          0,
-          3,
-          3,
-          3,
-          1,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 12,
-        "be": 7
-      },
-      {
-        "name": "Leipzig",
-        "matches": [
-          0,
-          0,
-          3,
-          3,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 13,
-        "be": 14
-      },
-      {
-        "name": "Elversberg",
-        "matches": [
-          3,
-          3,
-          0,
-          0,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 9,
-        "be": 17
-      },
-      {
-        "name": "Union Berlin",
-        "matches": [
-          3,
-          1,
-          1,
-          1,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 12,
-        "be": 10
-      },
-      {
-        "name": "Wolfsburg",
-        "matches": [
-          3,
-          0,
-          0,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 9
-      },
-      {
-        "name": "Paderborn 07",
-        "matches": [
-          0,
-          3,
-          3,
-          3,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 15,
-        "be": 7
-      },
-      {
-        "name": "Borussia Mönchengladbach",
-        "matches": [
-          3,
-          3,
-          3,
-          3,
-          3,
-          null,
           null,
           null,
           null,
@@ -1785,17 +1545,185 @@
           null
         ],
         "bm": 19,
-        "be": 4
+        "be": 11
       },
       {
-        "name": "Herta Berlin",
+        "name": "Stuttgart",
         "matches": [
           3,
           0,
+          1,
+          0,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 8,
+        "be": 10
+      },
+      {
+        "name": "Werder Breme",
+        "matches": [
+          3,
+          1,
           3,
           0,
           3,
+          0,
           null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 12,
+        "be": 12
+      },
+      {
+        "name": "Bayer Leverkusen",
+        "matches": [
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 8,
+        "be": 16
+      },
+      {
+        "name": "FC Cologne",
+        "matches": [
+          0,
+          3,
+          3,
+          3,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 13,
+        "be": 11
+      },
+      {
+        "name": "Leipzig",
+        "matches": [
+          0,
+          0,
+          3,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 14,
+        "be": 17
+      },
+      {
+        "name": "Elversberg",
+        "matches": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 12,
+        "be": 17
+      },
+      {
+        "name": "Union Berlin",
+        "matches": [
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 15,
+        "be": 10
+      },
+      {
+        "name": "Wolfsburg",
+        "matches": [
+          3,
+          0,
+          0,
+          0,
+          3,
+          3,
           null,
           null,
           null,
@@ -1810,6 +1738,78 @@
         ],
         "bm": 11,
         "be": 9
+      },
+      {
+        "name": "Paderborn 07",
+        "matches": [
+          0,
+          3,
+          3,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 15,
+        "be": 9
+      },
+      {
+        "name": "Borussia Mönchengladbach",
+        "matches": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 23,
+        "be": 5
+      },
+      {
+        "name": "Herta Berlin",
+        "matches": [
+          3,
+          0,
+          3,
+          0,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 13,
+        "be": 10
       }
     ]
   },
@@ -4027,6 +4027,12 @@
             "209": 1,
             "211": 1
           }
+        },
+        "5": {
+          "bm": 0,
+          "be": 2,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "2": {
@@ -4057,6 +4063,12 @@
         "4": {
           "bm": 4,
           "be": 3,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 0,
           "pts": 3,
           "scorers": {}
         }
@@ -4091,6 +4103,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 2,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "4": {
@@ -4121,6 +4139,12 @@
         "4": {
           "bm": 1,
           "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
           "pts": 3,
           "scorers": {}
         }
@@ -4155,6 +4179,12 @@
           "be": 1,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "6": {
@@ -4183,6 +4213,12 @@
           "scorers": {}
         },
         "4": {
+          "bm": 0,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
+        },
+        "5": {
           "bm": 0,
           "be": 3,
           "pts": 0,
@@ -4219,6 +4255,12 @@
           "be": 1,
           "pts": 1,
           "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 4,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "8": {
@@ -4250,6 +4292,12 @@
           "bm": 3,
           "be": 0,
           "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
           "scorers": {}
         }
       },
@@ -4283,6 +4331,12 @@
           "be": 5,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "10": {
@@ -4315,6 +4369,12 @@
           "be": 1,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "11": {
@@ -4343,6 +4403,12 @@
           "scorers": {}
         },
         "4": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
           "bm": 3,
           "be": 0,
           "pts": 3,
@@ -4379,6 +4445,12 @@
           "be": 1,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 0,
+          "be": 2,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "13": {
@@ -4411,6 +4483,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 4,
+          "be": 1,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "14": {
@@ -4441,6 +4519,12 @@
         "4": {
           "bm": 4,
           "be": 3,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
           "pts": 3,
           "scorers": {}
         }
