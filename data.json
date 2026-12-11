@@ -735,7 +735,7 @@
           3,
           3,
           3,
-          null,
+          3,
           null,
           null,
           null,
@@ -748,8 +748,8 @@
           null,
           null
         ],
-        "bm": 23,
-        "be": 6
+        "bm": 25,
+        "be": 7
       },
       {
         "name": "Real Madrid",
@@ -783,7 +783,7 @@
           1,
           1,
           3,
-          null,
+          3,
           null,
           null,
           null,
@@ -796,8 +796,8 @@
           null,
           null
         ],
-        "bm": 17,
-        "be": 14
+        "bm": 21,
+        "be": 16
       },
       {
         "name": "Valence",
@@ -807,7 +807,79 @@
           0,
           0,
           3,
+          3,
           null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 12,
+        "be": 11
+      },
+      {
+        "name": "Villareal",
+        "matches": [
+          1,
+          1,
+          3,
+          3,
+          0,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 15,
+        "be": 14
+      },
+      {
+        "name": "Real Betis",
+        "matches": [
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 16,
+        "be": 14
+      },
+      {
+        "name": "FC Seville",
+        "matches": [
+          1,
+          0,
+          3,
+          1,
+          0,
+          0,
           null,
           null,
           null,
@@ -821,17 +893,17 @@
           null
         ],
         "bm": 9,
-        "be": 11
+        "be": 20
       },
       {
-        "name": "Villareal",
+        "name": "Osasuna",
         "matches": [
-          1,
-          1,
-          3,
-          3,
           0,
-          null,
+          1,
+          3,
+          1,
+          0,
+          3,
           null,
           null,
           null,
@@ -845,79 +917,7 @@
           null
         ],
         "bm": 11,
-        "be": 10
-      },
-      {
-        "name": "Real Betis",
-        "matches": [
-          3,
-          3,
-          0,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 15,
-        "be": 14
-      },
-      {
-        "name": "FC Seville",
-        "matches": [
-          1,
-          0,
-          3,
-          1,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 17
-      },
-      {
-        "name": "Osasuna",
-        "matches": [
-          0,
-          1,
-          3,
-          1,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 9,
-        "be": 12
+        "be": 13
       },
       {
         "name": "Español Barcelone",
@@ -927,7 +927,7 @@
           3,
           3,
           0,
-          null,
+          3,
           null,
           null,
           null,
@@ -940,7 +940,7 @@
           null,
           null
         ],
-        "bm": 15,
+        "bm": 18,
         "be": 12
       },
       {
@@ -951,7 +951,79 @@
           3,
           0,
           0,
+          0,
           null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 16,
+        "be": 7
+      },
+      {
+        "name": "Levante",
+        "matches": [
+          1,
+          3,
+          0,
+          0,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 10,
+        "be": 8
+      },
+      {
+        "name": "Getafe",
+        "matches": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 19,
+        "be": 6
+      },
+      {
+        "name": "Rayo Valleccano",
+        "matches": [
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
           null,
           null,
           null,
@@ -965,65 +1037,41 @@
           null
         ],
         "bm": 15,
-        "be": 4
+        "be": 18
       },
       {
-        "name": "Levante",
+        "name": "Real Sociedad",
         "matches": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 9,
+        "be": 15
+      },
+      {
+        "name": "Valladollid",
+        "matches": [
+          3,
+          0,
+          3,
+          0,
+          0,
           1,
-          3,
-          0,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 7,
-        "be": 8
-      },
-      {
-        "name": "Getafe",
-        "matches": [
-          3,
-          3,
-          3,
-          3,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 17,
-        "be": 5
-      },
-      {
-        "name": "Rayo Valleccano",
-        "matches": [
-          0,
-          0,
-          0,
-          3,
-          3,
-          null,
           null,
           null,
           null,
@@ -1038,54 +1086,6 @@
         ],
         "bm": 9,
         "be": 14
-      },
-      {
-        "name": "Real Sociedad",
-        "matches": [
-          0,
-          0,
-          0,
-          0,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 6,
-        "be": 15
-      },
-      {
-        "name": "Valladollid",
-        "matches": [
-          3,
-          0,
-          3,
-          0,
-          0,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 8,
-        "be": 13
       }
     ],
     "Ligue 1": [
@@ -2409,6 +2409,15 @@
             "199": 2,
             "219": 1
           }
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
+          "scorers": {
+            "15": 1,
+            "199": 1
+          }
         }
       },
       "1": {
@@ -2485,6 +2494,12 @@
           "be": 4,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 4,
+          "be": 2,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "3": {
@@ -2515,6 +2530,12 @@
         "4": {
           "bm": 4,
           "be": 2,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 0,
           "pts": 3,
           "scorers": {}
         }
@@ -2549,6 +2570,12 @@
           "be": 3,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 4,
+          "be": 4,
+          "pts": 1,
+          "scorers": {}
         }
       },
       "5": {
@@ -2578,6 +2605,12 @@
         },
         "4": {
           "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 1,
           "be": 0,
           "pts": 3,
           "scorers": {}
@@ -2613,6 +2646,12 @@
           "be": 5,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "7": {
@@ -2645,6 +2684,12 @@
           "be": 2,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "8": {
@@ -2676,6 +2721,12 @@
           "bm": 0,
           "be": 2,
           "pts": 0,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
           "scorers": {}
         }
       },
@@ -2718,6 +2769,12 @@
           "scorers": {
             "128": 1
           }
+        },
+        "5": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "10": {
@@ -2746,6 +2803,12 @@
           "scorers": {}
         },
         "4": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
           "bm": 3,
           "be": 0,
           "pts": 3,
@@ -2782,6 +2845,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "12": {
@@ -2812,6 +2881,12 @@
         "4": {
           "bm": 5,
           "be": 1,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 6,
+          "be": 4,
           "pts": 3,
           "scorers": {}
         }
@@ -2846,6 +2921,12 @@
           "be": 2,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 0,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "14": {
@@ -2877,6 +2958,12 @@
           "bm": 0,
           "be": 3,
           "pts": 0,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 1,
+          "pts": 1,
           "scorers": {}
         }
       }
