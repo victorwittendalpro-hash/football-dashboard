@@ -421,7 +421,7 @@
           1,
           3,
           0,
-          null,
+          0,
           null,
           null,
           null,
@@ -434,8 +434,8 @@
           null,
           null
         ],
-        "bm": 9,
-        "be": 8
+        "bm": 11,
+        "be": 13
       },
       {
         "name": "Manchester United",
@@ -1964,6 +1964,15 @@
           "be": 2,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 5,
+          "pts": 0,
+          "scorers": {
+            "144": 1,
+            "220": 1
+          }
         }
       },
       "3": {
