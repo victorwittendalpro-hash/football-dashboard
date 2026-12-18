@@ -1144,7 +1144,7 @@
           null,
           null,
           null,
-          null,
+          0,
           0,
           null,
           null,
@@ -1158,8 +1158,8 @@
           null,
           null
         ],
-        "bm": 19,
-        "be": 14
+        "bm": 15,
+        "be": 15
       },
       {
         "name": "Red Star",
@@ -1168,7 +1168,7 @@
           null,
           null,
           null,
-          null,
+          0,
           1,
           null,
           null,
@@ -1182,8 +1182,8 @@
           null,
           null
         ],
-        "bm": 18,
-        "be": 10
+        "bm": 12,
+        "be": 8
       },
       {
         "name": "OM",
@@ -1192,7 +1192,7 @@
           null,
           null,
           null,
-          null,
+          3,
           3,
           null,
           null,
@@ -1206,8 +1206,8 @@
           null,
           null
         ],
-        "bm": 10,
-        "be": 14
+        "bm": 12,
+        "be": 10
       },
       {
         "name": "Strasbourg",
@@ -1216,7 +1216,7 @@
           null,
           null,
           null,
-          null,
+          1,
           1,
           null,
           null,
@@ -1231,7 +1231,7 @@
           null
         ],
         "bm": 14,
-        "be": 10
+        "be": 9
       },
       {
         "name": "Toulouse",
@@ -1240,7 +1240,7 @@
           null,
           null,
           null,
-          null,
+          3,
           0,
           null,
           null,
@@ -1254,8 +1254,8 @@
           null,
           null
         ],
-        "bm": 16,
-        "be": 16
+        "bm": 20,
+        "be": 15
       },
       {
         "name": "OL",
@@ -1264,7 +1264,7 @@
           null,
           null,
           null,
-          null,
+          3,
           3,
           null,
           null,
@@ -1288,7 +1288,7 @@
           null,
           null,
           null,
-          null,
+          3,
           0,
           null,
           null,
@@ -1302,7 +1302,7 @@
           null,
           null
         ],
-        "bm": 10,
+        "bm": 14,
         "be": 11
       },
       {
@@ -1312,31 +1312,7 @@
           null,
           null,
           null,
-          null,
-          3,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "bm": 15,
-        "be": 12
-      },
-      {
-        "name": "Auxerre",
-        "matches": [
-          null,
-          null,
-          null,
-          null,
-          null,
+          0,
           3,
           null,
           null,
@@ -1351,7 +1327,31 @@
           null
         ],
         "bm": 13,
-        "be": 11
+        "be": 15
+      },
+      {
+        "name": "Auxerre",
+        "matches": [
+          null,
+          null,
+          null,
+          null,
+          3,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bm": 13,
+        "be": 8
       },
       {
         "name": "AS Saint-Etienne",
@@ -1360,7 +1360,7 @@
           null,
           null,
           null,
-          null,
+          0,
           1,
           null,
           null,
@@ -1374,8 +1374,8 @@
           null,
           null
         ],
-        "bm": 18,
-        "be": 9
+        "bm": 17,
+        "be": 13
       },
       {
         "name": "FC Nantes",
@@ -1384,7 +1384,7 @@
           null,
           null,
           null,
-          null,
+          3,
           0,
           null,
           null,
@@ -1408,7 +1408,7 @@
           null,
           null,
           null,
-          null,
+          1,
           1,
           null,
           null,
@@ -1422,8 +1422,8 @@
           null,
           null
         ],
-        "bm": 13,
-        "be": 10
+        "bm": 12,
+        "be": 7
       },
       {
         "name": "Brest",
@@ -1432,7 +1432,7 @@
           null,
           null,
           null,
-          null,
+          3,
           0,
           null,
           null,
@@ -1446,7 +1446,7 @@
           null,
           null
         ],
-        "bm": 11,
+        "bm": 9,
         "be": 14
       }
     ],
@@ -3222,9 +3222,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 4,
-          "be": 1,
-          "pts": 3,
+          "bm": 0,
+          "be": 2,
+          "pts": 0,
           "scorers": {}
         },
         "5": {
@@ -3260,9 +3260,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 6,
-          "be": 4,
-          "pts": 3,
+          "bm": 0,
+          "be": 2,
+          "pts": 0,
           "scorers": {}
         },
         "5": {
@@ -3298,9 +3298,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 0,
-          "be": 5,
-          "pts": 0,
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
           "scorers": {}
         },
         "5": {
@@ -3337,8 +3337,8 @@
         },
         "4": {
           "bm": 1,
-          "be": 2,
-          "pts": 0,
+          "be": 1,
+          "pts": 1,
           "scorers": {}
         },
         "5": {
@@ -3374,9 +3374,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 0,
-          "be": 2,
-          "pts": 0,
+          "bm": 4,
+          "be": 1,
+          "pts": 3,
           "scorers": {}
         },
         "5": {
@@ -3423,8 +3423,7 @@
           "be": 2,
           "pts": 3,
           "scorers": {
-            "216": 1,
-            "217": 1
+            "199": 3
           }
         },
         "5": {
@@ -3462,9 +3461,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 0,
+          "bm": 4,
           "be": 3,
-          "pts": 0,
+          "pts": 3,
           "scorers": {}
         },
         "5": {
@@ -3500,9 +3499,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 3,
-          "be": 0,
-          "pts": 3,
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
           "scorers": {}
         },
         "5": {
@@ -3539,8 +3538,8 @@
         },
         "4": {
           "bm": 1,
-          "be": 3,
-          "pts": 0,
+          "be": 0,
+          "pts": 3,
           "scorers": {}
         },
         "5": {
@@ -3576,9 +3575,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 3,
-          "be": 0,
-          "pts": 3,
+          "bm": 2,
+          "be": 4,
+          "pts": 0,
           "scorers": {}
         },
         "5": {
@@ -3652,9 +3651,9 @@
           "scorers": {}
         },
         "4": {
-          "bm": 1,
-          "be": 3,
-          "pts": 0,
+          "bm": 0,
+          "be": 0,
+          "pts": 1,
           "scorers": {}
         },
         "5": {
@@ -3690,7 +3689,7 @@
           "scorers": {}
         },
         "4": {
-          "bm": 3,
+          "bm": 1,
           "be": 0,
           "pts": 3,
           "scorers": {}
@@ -6060,14 +6059,14 @@
       "career": {
         "S9": "OL"
       },
-      "total": 7,
+      "total": 10,
       "CL": 0,
       "SN": 0,
       "CH": 0,
       "EU": 0,
       "CP": 0,
       "seasons": {
-        "S9": 7
+        "S9": 10
       },
       "t_sa": 0,
       "t_l1": 0,
@@ -6078,7 +6077,7 @@
       "t_el": 0,
       "t_total": 0,
       "_custom": true,
-      "_value": 110900000,
+      "_value": 128000000,
       "_origS8": 0
     }
   ],
