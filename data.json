@@ -3431,7 +3431,9 @@
           "bm": 2,
           "be": 0,
           "pts": 3,
-          "scorers": {}
+          "scorers": {
+            "199": 2
+          }
         }
       },
       "8": {
@@ -6058,14 +6060,14 @@
       "career": {
         "S9": "OL"
       },
-      "total": 0,
+      "total": 7,
       "CL": 0,
       "SN": 0,
       "CH": 0,
       "EU": 0,
       "CP": 0,
       "seasons": {
-        "S9": 0
+        "S9": 7
       },
       "t_sa": 0,
       "t_l1": 0,
@@ -6076,7 +6078,8 @@
       "t_el": 0,
       "t_total": 0,
       "_custom": true,
-      "_value": 50400000
+      "_value": 110900000,
+      "_origS8": 0
     }
   ],
   "awardsData": {},
