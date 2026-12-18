@@ -1121,7 +1121,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -1134,8 +1134,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 14,
+        "be": 9
       },
       {
         "name": "OGC Nice",
@@ -3194,6 +3194,14 @@
           "be": 3,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 0,
+          "pts": 3,
+          "scorers": {
+            "86": 1
+          }
         }
       },
       "2": {
