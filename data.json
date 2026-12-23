@@ -35,7 +35,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -48,8 +48,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 31,
+        "be": 5
       },
       {
         "name": "Côme",
@@ -83,7 +83,7 @@
           null,
           null,
           null,
-          null,
+          1,
           null,
           null,
           null,
@@ -96,8 +96,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 12,
+        "be": 9
       },
       {
         "name": "Atalanta",
@@ -131,7 +131,7 @@
           null,
           null,
           null,
-          null,
+          1,
           null,
           null,
           null,
@@ -144,8 +144,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 8,
+        "be": 11
       },
       {
         "name": "Bologne",
@@ -155,7 +155,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -168,8 +168,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 19,
+        "be": 19
       },
       {
         "name": "Udinese",
@@ -179,7 +179,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -192,8 +192,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 19,
+        "be": 15
       },
       {
         "name": "Torino",
@@ -203,7 +203,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -216,8 +216,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 12,
+        "be": 16
       },
       {
         "name": "Frosinone",
@@ -227,7 +227,7 @@
           null,
           null,
           null,
-          null,
+          0,
           null,
           null,
           null,
@@ -240,8 +240,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 13,
+        "be": 15
       },
       {
         "name": "Cagliari",
@@ -251,7 +251,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -264,8 +264,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 10,
+        "be": 9
       },
       {
         "name": "Helas Verone",
@@ -275,7 +275,7 @@
           null,
           null,
           null,
-          null,
+          1,
           null,
           null,
           null,
@@ -288,8 +288,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 14,
+        "be": 17
       },
       {
         "name": "Napoli",
@@ -299,7 +299,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -312,8 +312,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 13,
+        "be": 12
       },
       {
         "name": "Sassuolo",
@@ -323,7 +323,7 @@
           null,
           null,
           null,
-          null,
+          3,
           null,
           null,
           null,
@@ -336,8 +336,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 6,
+        "be": 8
       },
       {
         "name": "Lecce",
@@ -347,7 +347,7 @@
           null,
           null,
           null,
-          null,
+          1,
           null,
           null,
           null,
@@ -360,8 +360,8 @@
           null,
           null
         ],
-        "bm": 0,
-        "be": 0
+        "bm": 11,
+        "be": 11
       }
     ],
     "Premier League": [
@@ -3801,6 +3801,16 @@
             "65": 1,
             "168": 1
           }
+        },
+        "5": {
+          "bm": 4,
+          "be": 2,
+          "pts": 3,
+          "scorers": {
+            "7": 1,
+            "65": 1,
+            "168": 2
+          }
         }
       },
       "2": {
@@ -3880,6 +3890,12 @@
           "be": 4,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 2,
+          "pts": 1,
+          "scorers": {}
         }
       },
       "4": {
@@ -3947,6 +3963,12 @@
           "be": 5,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 2,
+          "pts": 1,
+          "scorers": {}
         }
       },
       "6": {
@@ -3978,6 +4000,12 @@
           "bm": 2,
           "be": 2,
           "pts": 1,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 6,
+          "be": 4,
+          "pts": 3,
           "scorers": {}
         }
       },
@@ -4011,6 +4039,12 @@
           "be": 4,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 6,
+          "be": 4,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "8": {
@@ -4042,6 +4076,12 @@
           "bm": 2,
           "be": 4,
           "pts": 0,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 1,
+          "pts": 3,
           "scorers": {}
         }
       },
@@ -4075,6 +4115,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 3,
+          "pts": 0,
+          "scorers": {}
         }
       },
       "10": {
@@ -4105,6 +4151,12 @@
         "4": {
           "bm": 5,
           "be": 1,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 1,
+          "be": 0,
           "pts": 3,
           "scorers": {}
         }
@@ -4139,6 +4191,12 @@
           "be": 3,
           "pts": 0,
           "scorers": {}
+        },
+        "5": {
+          "bm": 4,
+          "be": 4,
+          "pts": 1,
+          "scorers": {}
         }
       },
       "12": {
@@ -4169,6 +4227,12 @@
         "4": {
           "bm": 1,
           "be": 0,
+          "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 4,
+          "be": 1,
           "pts": 3,
           "scorers": {}
         }
@@ -4203,6 +4267,12 @@
           "be": 0,
           "pts": 3,
           "scorers": {}
+        },
+        "5": {
+          "bm": 3,
+          "be": 2,
+          "pts": 3,
+          "scorers": {}
         }
       },
       "14": {
@@ -4234,6 +4304,12 @@
           "bm": 2,
           "be": 1,
           "pts": 3,
+          "scorers": {}
+        },
+        "5": {
+          "bm": 2,
+          "be": 2,
+          "pts": 1,
           "scorers": {}
         }
       }
