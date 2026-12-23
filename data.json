@@ -6085,6 +6085,36 @@
       "_custom": true,
       "_value": 122300000,
       "_origS8": 0
+    },
+    {
+      "rank": 201,
+      "name": "Ebrima Tunkara",
+      "nameRaw": "Ebrima Tunkara",
+      "age": 16,
+      "post": "MO",
+      "ligue": "LA",
+      "currentClub": "FC Barcelone",
+      "career": {
+        "S9": "FC Barcelone"
+      },
+      "total": 0,
+      "CL": 0,
+      "SN": 0,
+      "CH": 0,
+      "EU": 0,
+      "CP": 0,
+      "seasons": {
+        "S9": 0
+      },
+      "t_sa": 0,
+      "t_l1": 0,
+      "t_pl": 0,
+      "t_lg": 0,
+      "t_bu": 0,
+      "t_cl": 0,
+      "t_el": 0,
+      "t_total": 0,
+      "_custom": true
     }
   ],
   "awardsData": {},
