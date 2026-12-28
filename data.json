@@ -6129,6 +6129,14 @@
   "archives": [],
   "playerLigueOverrides": {},
   "playerClubOverrides": {
+    "2": {
+      "club": "Inter Milan",
+      "season": "S9"
+    },
+    "48": {
+      "club": "AS Monaco",
+      "season": "S9"
+    },
     "128": {
       "club": "Atletico Madrid",
       "season": "S9"
