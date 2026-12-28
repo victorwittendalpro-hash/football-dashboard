@@ -6128,7 +6128,12 @@
   },
   "archives": [],
   "playerLigueOverrides": {},
-  "playerClubOverrides": {},
+  "playerClubOverrides": {
+    "142": {
+      "club": "FC Barcelone",
+      "season": "S9"
+    }
+  },
   "customPlayers": [
     {
       "rank": 200,
