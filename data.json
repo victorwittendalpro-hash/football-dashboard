@@ -6289,6 +6289,36 @@
       "t_el": 0,
       "t_total": 0,
       "_custom": true
+    },
+    {
+      "rank": 202,
+      "name": "W. Odobert",
+      "nameRaw": "W. Odobert",
+      "age": 21,
+      "post": "AC",
+      "ligue": "PL",
+      "currentClub": "Arsenal",
+      "career": {
+        "S9": "Arsenal"
+      },
+      "total": 13,
+      "CL": 0,
+      "SN": 0,
+      "CH": 13,
+      "EU": 0,
+      "CP": 0,
+      "seasons": {
+        "S9": 13
+      },
+      "t_sa": 0,
+      "t_l1": 0,
+      "t_pl": 0,
+      "t_lg": 0,
+      "t_bu": 0,
+      "t_cl": 0,
+      "t_el": 0,
+      "t_total": 0,
+      "_custom": true
     }
   ],
   "awardsData": {},
